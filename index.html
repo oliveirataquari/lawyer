@@ -2,1109 +2,1169 @@
 <html lang="pt-BR">
 
 <head>
+  <!-- ===================================================================
+       BaseOne | Template multi-negócio em Bootstrap 5
+       Versão: 1.0 (06/11/2026)
+       Autor: Tiago Oliveira
+       =================================================================== -->
+
+  <!-- ===== Codificação e responsividade ===== -->
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Lawyer</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- ===== SEO básico (TROCAR em cada projeto) ===== -->
+  <title>Lawyer | Escritório Template</title>
+  <meta name="description" content="Descrição da empresa em até 155 caracteres, com a palavra-chave principal.">
+  <meta name="keywords" content="palavra-chave 1, palavra-chave 2, palavra-chave 3">
+  <meta name="author" content="Nome da Empresa">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.seudominio.com.br/">
+  <meta name="theme-color" content="#2f6fed">
 
-  <!-- Fonts Google -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <!-- Roboto + Poppins + Montserrat -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-  <!-- Fonts Space Grotesk -->
-  <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"> -->
-  <!-- Fonts Font Awesome -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet" >
+  <!-- ===== Open Graph (pré-visualização no WhatsApp, Facebook, LinkedIn) ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Nome da Empresa">
+  <meta property="og:title" content="Nome da Empresa | Slogan ou serviço principal">
+  <meta property="og:description" content="Descrição curta da empresa.">
+  <meta property="og:url" content="https://www.seudominio.com.br/">
+  <meta property="og:image" content="https://www.seudominio.com.br/assets/img/og-image.jpg">
+  <!-- sugestão: 1200x630 px -->
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- ===== Twitter / X Card ===== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nome da Empresa | Slogan ou serviço principal">
+  <meta name="twitter:description" content="Descrição curta da empresa.">
+  <meta name="twitter:image" content="https://www.seudominio.com.br/assets/img/og-image.jpg">
 
-  <!-- Main CSS File -->
+  <!-- ===== Favicon ===== -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <!-- <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png"> -->
+
+  <!-- ===== Dados estruturados (JSON-LD) para o Google ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Nome da Empresa",
+    "url": "https://www.seudominio.com.br/",
+    "logo": "https://www.seudominio.com.br/assets/img/logo.png",
+    "sameAs": []
+  }
+  </script>
+
+  <!-- ===== Fontes do Google (Poppins = títulos | Open Sans = textos) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- ===== CSS de terceiros via CDN ===== -->
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Font Awesome (usar principalmente para ícones de marcas: WhatsApp, Instagram etc.) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <!-- ===== Bibliotecas OPCIONAIS: descomente só o que o projeto usar ===== -->
+  <!-- AOS (animações ao rolar) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Swiper (carrosséis) -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+  <!-- GLightbox (galeria / modal) -->
+  <link href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" rel="stylesheet">
+  <!-- (Isotope não tem CSS: só JS, veja o final da página) -->
+
+  <!-- ===== CSS principal do template (sempre por último para sobrescrever o resto) ===== -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Axis
-  * Template URL: https://bootstrapmade.com/axis-bootstrap-corporate-template/
-  * Updated: Sep 13 2025 with Bootstrap v5.3.8
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body class="index-page">
+<!-- data-bs-spy: destaca no menu a seção que está visível (Scrollspy do Bootstrap) -->
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+<body data-bs-spy="scroll" data-bs-target="#navmenu" data-bs-root-margin="-80px 0px -60% 0px"
+  data-bs-smooth-scroll="true" tabindex="0">
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">Lawyer<span class="copyright">©</span></h1>
+  <!-- =====================================================================
+       PRELOADER (ícone de carregamento)
+       Cobre a página até tudo carregar; o main.js o esconde depois.
+       Para remover do projeto: apague este bloco, o bloco "21" do CSS e o
+       bloco PRELOADER do main.js.
+       ===================================================================== -->
+  <div id="preloader" role="status" aria-label="Carregando">
+    <div class="preloader-anel"></div>
+    <span class="visually-hidden">Carregando…</span>
+  </div>
+  <!-- Sem JavaScript o preloader nunca sumiria: esta linha o desativa nesse caso -->
+  <noscript>
+    <style>
+      #preloader {
+        display: none;
+      }
+    </style>
+  </noscript>
+
+
+  <!-- Link de acessibilidade: permite pular o menu usando o teclado -->
+  <a class="visually-hidden-focusable skip-link" href="#main">Ir para o conteúdo</a>
+
+  <!-- =====================================================================
+       CABEÇALHO (fixo no topo)
+       Desktop: [Logo] ........ [Menu centralizado] ........ [Botão]
+       Mobile : [Logo] ................... [Botão] [Hambúrguer]
+       ===================================================================== -->
+
+  <header id="header" class="header header-sobre-hero">
+    <div class="container header-inner">
+
+      <!-- 1) LOGO (esquerda) | para usar imagem: <img src="assets/img/logo.png" alt="Nome da Empresa" height="36"> -->
+      <!--<img class="logo-img logo-branco" src="assets/img/logo-branco.png" alt="Nome da Empresa" height="36"> -->
+      <!--<img class="logo-img logo-escuro" src="assets/img/logo.png" alt="" height="36" aria-hidden="true"> -->
+
+      <a href="index.html" class="logo" aria-label="Nome da Empresa - página inicial">
+        <i class="bi bi-bookmark" aria-hidden="true" style="color: var(--color-primary);"></i>
+        <span>LAWYER</span>
       </a>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero2" class="active">Início</a></li>
-          <li><a href="#services">Atuação</a></li>
-          <li><a href="#why-us">Diferenciais</a></li>
-          <li><a href="#team">Profissionais</a></li>
-          <li class="dropdown hide"><a href="#"><span>Dropdown</span> <i
-                class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i
-                    class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
+      <!-- 2) MENU DE NAVEGAÇÃO (centro no desktop | painel que abre abaixo do header no mobile) -->
+      <nav id="navmenu" class="navmenu collapse" aria-label="Menu principal">
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item has-submenu">
+            <a class="nav-link" href="#servicos" aria-haspopup="true">Serviços <i
+                class="bi bi-chevron-down submenu-seta" aria-hidden="true"></i></a>
+            <ul class="submenu">
+              <li><a href="#servicos">Serviço um</a></li>
+              <li><a href="#servicos">Serviço dois</a></li>
+              <li><a href="#servicos">Serviço três</a></li>
             </ul>
           </li>
-          <li><a href="#contact">Contato</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfólio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
+
+      <!-- 3) AÇÕES (direita): botão de contato + hambúrguer (este só aparece no mobile) -->
+      <div class="header-actions">
+        <a class="btn btn-cta" href="#contato"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i> Fale
+          conosco</a>
+
+        <button class="header-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu"
+          aria-controls="navmenu" aria-expanded="false" aria-label="Abrir ou fechar o menu">
+          <i class="bi bi-list" aria-hidden="true"></i>
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
 
     </div>
   </header>
+  <!-- ===== Fim do cabeçalho ===== -->
 
 
 
-  <main class="main">
+  <!-- =====================================================================
+       CONTEÚDO PRINCIPAL
+       As seções entram aqui, uma por vez (hero, sobre, serviços...).
+  ===================================================================== -->
+  <main id="main">
 
-    <!-- Hero vídeo Section -->
-    <section id="home" class="hero-video section">
 
-      <!-- Vídeo background -->
-      <div class="video-background">
-        <video autoplay="" muted="" loop="" playsinline="">
-          <source src="assets/img/hero-video.webm" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-overlay"></div>
-      </div> <!-- /video-->
+    <!-- =====================================================================
+         HERO-VIDEO (opcional) | vídeo em background, 100vh
+         Use ESTE hero no lugar do hero normal (os dois usam id="hero").
+         Vídeo: coloque em assets/video/ (crie a pasta). MP4 (H.264) de até
+         ~5 MB e sem áudio carrega melhor. O "muted" é obrigatório para
+         o autoplay funcionar nos navegadores.
+         A escuridão do overlay se ajusta no CSS: --hero-video-overlay.
+         ===================================================================== -->
+    <section id="hero" class="hero-video">
 
-      <div class="hero-content">
+      <!-- Vídeo de fundo -->
+      <video class="hero-video-media" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+        <!-- poster="assets/img/hero-video-poster.jpg"  (imagem mostrada enquanto o vídeo carrega; opcional) -->
+        <source src="assets/img/hero-video.webm" type="video/webm">
+      </video>
 
-        <div class="container position-relative">
-          <div class="row justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1 data-aos="fade-up" data-aos-delay="100">Defendendo seus direitos com estratégia e compromisso</h1>
-              <h3 data-aos="fade-up" data-aos-delay="200">Atuação jurídica especializada para pessoas físicas e empresas, oferecendo orientação clara, atendimento personalizado.</h3>
-              <div class="hero-buttons pt-4" data-aos="fade-up" data-aos-delay="300">
-                <a href="#hero2" class="btn btn-primary">Conheça nossas soluções</a>
-                <a href="https://wa.me/#" class="btn btn-outline" target="_blank"><i class="bi bi-whatsapp pe-2"></i>Agende conosco</a>
-              </div>
-            </div>
+      <!-- Camada escura à frente do vídeo -->
+      <div class="hero-video-overlay"></div>
+
+      <!-- Conteúdo -->
+      <div class="container hero-video-conteudo">
+        <div data-aos="fade-up" data-aos-delay="100">
+          <h1 class="hero-video-titulo">Título principal com a proposta de valor</h1>
+          <p class="hero-video-texto">
+            Texto curto de apoio, com duas ou três linhas explicando o que a empresa faz e para quem.
+          </p>
+          <div class="hero-video-acoes" data-aos="fade-up" data-aos-delay="200">
+            <a href="#servicos" class="btn btn-cta">Conheça nossos serviços</a>
+            <a href="#contato" class="btn btn-cta-outline">Fale conosco</a>
           </div>
         </div>
-
       </div>
 
-      </div>
-
-    </section><!-- /Hero video Section -->
+    </section>
 
 
-
-    <!-- Hero Section -->
-    <section id="hero2" class="hero section light-background">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row">
-          <div class="col-lg-6 d-flex align-items-center pe-0 order-2 order-lg-1">
-            <div class="hero-content pb-lg-5">
-              <h1 data-aos="fade-up" data-aos-delay="200">Assessoria jurídica com ética, estratégia e compromisso</h1>
-              <p data-aos="fade-up" data-aos-delay="300">Atuamos na defesa dos direitos de pessoas e empresas, oferecendo orientação jurídica clara, atendimento personalizado e acompanhamento próximo em cada etapa.
-                Nosso compromisso é proporcionar segurança jurídica e soluções adequadas para cada situação.</p>
-              <!-- <p data-aos="fade-up" data-aos-delay="300">Atuamos na defesa dos direitos de pessoas e empresas, oferecendo orientação jurídica clara, atendimento personalizado e acompanhamento próximo em cada etapa. Nosso compromisso é proporcionar segurança jurídica e soluções adequadas para cada situação.</p> -->
-              <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
-                <a href="#about" class="btn-primary">Fale com um advogado</a>
-                <a href="#https://www.youtube.com/watch?v=Y7f98aduVJ8" class="btn-secondary glightbox"><i class="bi bi-play-circle"></i>Veja nosso vídeo</a>
-              </div>
-
-              <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
-                <div class="col-4 stat-item">
-                  <div class="stat-number">10+</div>
-                  <div class="stat-label">Anos de atuação</div>
-                </div>
-                <div class="col-4 stat-item">
-                  <div class="stat-number">500+</div>
-                  <div class="stat-label">Casos atendidos</div>
-                </div>
-                <div class="col-4 stat-item">
-                  <div class="stat-number">99%</div>
-                  <div class="stat-label">Satisfação de nossos clientes</div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          <div class="col-lg-6 d-flex align-items-end p-0 order-1 order-lg-2">
-            <div class="hero-image" data-aos="fade-left" data-aos-delay="300">
-              <img src="assets/img/about/casal.jpg" alt="Business Success" class="img-fluid">
-              <div class="floating-card hide" data-aos="zoom-in" data-aos-delay="600">
-                <div class="card-icon">
-                  <i class="bi bi-graph-up-arrow"></i>
-                </div>
-                <div class="card-content">
-                  <h5>Revenue Growth</h5>
-                  <div class="growth-percentage">+45%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </section><!-- /Hero Section -->
-
-
-    <!-- About Section -->
-    <section id="about" class="about section hide">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">About</span>
-        <h2>About Us</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde
-          omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row align-items-center">
-          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
-            <div class="content">
-              <h2>Crafting Excellence Through Innovation and Dedication</h2>
-              <p class="lead">We are passionate professionals committed to delivering exceptional results that exceed
-                expectations and drive meaningful transformation.</p>
-
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat.</p>
-
-              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
-                laborum.</p>
-
-              <div class="stats-row">
-                <div class="stat-item">
-                  <div class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="15"
-                    data-purecounter-duration="1"></div>
-                  <div class="stat-label">Years Experience</div>
-                </div>
-                <div class="stat-item">
-                  <div class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="850"
-                    data-purecounter-duration="1"></div>
-                  <div class="stat-label">Projects Completed</div>
-                </div>
-                <div class="stat-item">
-                  <div class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="240"
-                    data-purecounter-duration="1"></div>
-                  <div class="stat-label">Happy Clients</div>
-                </div>
-              </div>
-
-              <div class="cta-section">
-                <a href="#" team="" class="btn-outline">Meet Our Team</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
-            <div class="image-wrapper">
-              <img src="assets/img/about/about-square-12.webp" alt="About us" class="img-fluid">
-              <div class="floating-card" data-aos="zoom-in" data-aos-delay="500">
-                <div class="card-content">
-                  <div class="icon">
-                    <i class="bi bi-award"></i>
-                  </div>
-                  <div class="text">
-                    <h4>Award Winning</h4>
-                    <p>Recognized for excellence in our industry</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </section><!-- /About Section -->
-
-
-
-    <!-- Services Section -->
-    <section id="services" class="services section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Áreas de atuação</span>
-        <h2>Soluções Jurídicas para Diferentes Necessidades</h2>
-        <p>Com uma atuação pautada pela excelência técnica e pelo compromisso com os interesses de nossos clientes,
-          oferecemos assessoria e representação jurídica em diferentes áreas do Direito.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item">
-              <div class="service-icon">
-                <i class="bi bi-people"></i>
-              </div>
-              <h3>Direito Civil</h3>
-              <p>Contratos, indenizações, responsabilidade civil e conflitos patrimoniais.</p>
-              <a href="service-details.html" class="service-link">
-                Learn More <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item">
-              <div class="service-icon">
-                <i class="bi bi-briefcase"></i>
-              </div>
-              <h3>Direito Trabalhista</h3>
-              <p>Defesa de empregados e empregadores em demandas trabalhistas.</p>
-              <a href="service-details.html" class="service-link">
-                Learn More <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="service-item">
-              <div class="service-icon">
-                <i class="bi bi-umbrella"></i>
-              </div>
-              <h3>Direito Previdenciário</h3>
-              <p>Aposentadorias, benefícios e revisões junto ao INSS.</p>
-              <a href="service-details.html" class="service-link">
-                Learn More <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item">
-              <div class="service-icon">
-                <i class="bi bi-building"></i>
-              </div>
-              <h3>Direito Empresarial</h3>
-              <p>Assessoria jurídica preventiva e consultiva para empresas.</p>
-              <a href="service-details.html" class="service-link">
-                Learn More <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item">
-              <div class="service-icon">
-                <i class="bi bi-house-heart"></i>
-              </div>
-              <h3>Direito de Família</h3>
-              <p>Divórcio, guarda, pensão alimentícia e inventários.</p>
-              <a href="service-details.html" class="service-link">
-                Learn More <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="service-item">
-              <div class="service-icon">
-                <i class="bi bi-cart-check"></i>
-              </div>
-              <h3>Direito do Consumidor</h3>
-              <p>Defesa dos direitos do consumidor em situações de abuso ou prejuízo.</p>
-              <a href="service-details.html" class="service-link">
-                Learn More <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div><!-- End Service Item -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Services Section -->
-
-
-    <!-- Imagem fundo fixado -->
-    <section id="why-us2" class="background-img section" style="background-image: url(assets/img/bg-confianca1.jpg);">
+    <!-- =====================================================================
+         HERO 2 (segunda seção da página)
+    ===================================================================== -->
+    <section id="hero2" class="hero">
       <div class="container">
-        <div class="row" data-aos="fade-left" data-aos-delay="200">
-          <div class="col-12 text-center">
-            <h2>Há mais de 10 anos defendendo direitos e<br />construindo relações de confiança</h2>
+        <div class="row align-items-center gy-5">
+
+          <!-- Coluna de texto -->
+          <div class="col-lg-6">
+            <!-- Use só UM <h1> por página (importante para SEO) -->
+            <h1 class="hero-title">Título principal com a proposta de valor</h1>
+            <p class="hero-text">
+              Texto curto de apoio, com duas ou três linhas explicando o que a empresa faz e para quem.
+            </p>
+
+            <!-- Botões: o principal (cheio) e o secundário (contorno) -->
+            <div class="hero-actions">
+              <a href="#servicos" class="btn btn-cta">Conheça nossos serviços</a>
+              <a href="#portfolio" class="btn btn-cta-outline">Ver portfólio</a>
+            </div>
           </div>
+
+          <!-- Coluna da imagem -->
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <!-- Para usar foto, troque o <i> por:
+                   <img src="assets/img/hero.jpg" alt="Descrição da imagem" width="800" height="600"> -->
+              <i class="bi bi-image" aria-hidden="true"></i>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
-    <!-- / Imagem fundo fixado -->
 
 
-    <!-- Why Us Section -->
-    <section id="why-us" class="why-us section">
 
-      <!-- Section Title -->
-      <div class="container section-title pb-1" data-aos="fade-up">
-        <span class="subtitle">Diferenciais</span>
-        <h2>Por que escolher nosso Escritório?</h2>
-        <!-- <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p> -->
-      </div><!-- End Section Title -->
+    <!-- =====================================================================
+         SOBRE NÓS
+    ===================================================================== -->
+    <section id="sobre" class="secao secao-fundo">
+      <div class="container">
+        <div class="row align-items-center gy-5">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row g-5 hide">
-          <div class="col-lg-6 d-flex align-items-center" data-aos="fade-right" data-aos-delay="200">
-            <div class="content">
-              <!-- <h2>Why Partner With Us</h2> -->
-              <p>Experiência, comprometimento e atendimento personalizado para oferecer segurança jurídica a pessoas e
-                empresas em diferentes áreas do Direito.</p>
+          <!-- Coluna da imagem -->
+          <div class="col-lg-6">
+            <div class="sobre-visual">
+              <!-- Para usar foto, troque o <i> por:
+                   <img src="assets/img/sobre.jpg" alt="Descrição da imagem" width="800" height="600" loading="lazy"> -->
+              <i class="bi bi-image" aria-hidden="true"></i>
             </div>
           </div>
-          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
-            <div class="image-wrapper">
-              <img src="assets/img/bg-confianca1.jpg" alt="Professional team collaboration" class="img-fluid">
-            </div>
+
+          <!-- Coluna de texto -->
+          <div class="col-lg-6">
+            <span class="secao-rotulo">Sobre nós</span>
+            <h2 class="secao-titulo">Uma frase curta que resume quem somos.</h2>
+            <p class="sobre-texto">
+              Parágrafo de apresentação da empresa: há quanto tempo atua, o que faz e o que a diferencia.
+              Duas ou três linhas bastam.
+            </p>
+
+            <!-- Lista de destaques (copie e cole um <li> para adicionar mais itens) -->
+            <ul class="sobre-lista">
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Primeiro diferencial da empresa</span>
+              </li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Segundo diferencial da empresa</span>
+              </li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Terceiro diferencial da empresa</span>
+              </li>
+            </ul>
           </div>
+
         </div>
-
-        <div class="features-grid" data-aos="fade-up" data-aos-delay="400">
-          <div class="row g-5">
-
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-lightbulb"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Atendimento próximo e personalizado</h3>
-                  <p>Acompanhamento individual e soluções adequadas às necessidades de cada cliente.</p>
-                </div>
-              </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-award"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Transparência durante todo o processo</h3>
-                  <p>Informações claras sobre prazos, etapas e andamento do caso.</p>
-                </div>
-              </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-headset"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Estratégias jurídicas fundamentadas</h3>
-                  <p>Atuação baseada em legislação, jurisprudência e análise técnica.</p>
-                </div>
-              </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-graph-up-arrow"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Comunicação clara e acessível</h3>
-                  <p>Orientação jurídica sem linguagem excessivamente técnica.</p>
-                </div>
-              </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-headset"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Compromisso com ética e responsabilidade</h3>
-                  <p>Seriedade, sigilo profissional e respeito em cada atendimento.</p>
-                </div>
-              </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-graph-up-arrow"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Atuação preventiva e contenciosa</h3>
-                  <p>Suporte jurídico tanto na prevenção quanto na resolução de conflitos.</p>
-                </div>
-              </div>
-            </div><!-- End Feature Item -->
-
-          </div>
-        </div>
-
       </div>
-
-    </section><!-- /Why Us Section -->
-
+    </section>
 
 
-    <!-- Team Section -->
-    <section id="team" class="team section">
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Profissionais</span>
-        <h2>Conheça um pouco sobre nós</h2>
-        <!-- <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde
-          omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p> -->
-      </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-5">
+    <!-- =====================================================================
+         NÚMEROS | layout "numeros-painel" (contadores + gráfico rosca animado)
+         Os números sobem e o gráfico se desenha quando a seção aparece na tela
+         (controlado pelo main.js). O valor final fica escrito no HTML.
+         CONTADOR: data-contador = número final | data-prefixo / data-sufixo = texto antes/depois
+         GRÁFICO: cada <circle> tem --p (percentual) e --o (onde começa = soma dos anteriores).
+                  Os percentuais devem somar 100.
+         ===================================================================== -->
+    <section id="numeros" class="secao numeros-painel">
+      <div class="container">
 
-          <div class="col-lg-4 d-flex align-items-center order-2 order-lg-1 text-center text-lg-end" data-aos="fade-up"
-            data-aos-delay="300">
-            <div class="member-info text-center text-lg-end">
-              <h4>Dr. Ricardo Almeida</h4>
-              <span><i class="fa-solid fa-scale-balanced"></i> Sócio Fundador • Direito Empresarial<br />
-                <i class="bi bi-person-vcard"></i> OAB/RS 999.999</span>
-              <p>Mais de 12 anos auxiliando empresas e empreendedores na construção de relações comerciais seguras,
-                duradouras e juridicamente sólidas.</p>
-              <div class="social d-flex justify-content-center justify-content-lg-end">
-                <a href="#"><i class="bi bi-twitter-x"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
-                <a href="#"><i class="bi bi-github"></i></a>
-              </div>
-            </div>
-          </div><!-- End Team Member -->
-
-          <div class="col-lg-4 d-flex align-items-end justify-content-center order-1 order-lg-2" data-aos="fade-up"
-            data-aos-delay="100">
-            <div class="team-member">
-              <img src="assets/img/casal-transp1.webp" class="img-fluid" alt="Michael Chen" loading="lazy">
-            </div>
-          </div><!-- End imagem dupla -->
-
-          <div class="col-lg-4 d-flex align-items-center justify-content-center order-3 order-lg-3 text-lg-start"
-            data-aos="fade-up" data-aos-delay="300">
-            <div class="member-info text-center text-lg-start">
-              <h4>Dra. Mariana Costa</h4>
-              <span><i class="fa-solid fa-scale-balanced"></i> Sócia • Direito de Família e Sucessões<br />
-                <i class="bi bi-person-vcard"></i> OAB/RS 123.456</span>
-              <p>Atuação dedicada à proteção dos interesses familiares e patrimoniais, com atendimento humanizado e foco
-                na resolução eficiente de conflitos.</p>
-              <div class="social d-flex justify-content-center justify-content-lg-start">
-                <a href="#"><i class="bi bi-twitter-x"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
-                <a href="#"><i class="bi bi-github"></i></a>
-              </div>
-            </div>
-          </div><!-- End Team Member -->
-
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Em números</span>
+          <h2 class="secao-titulo">Nossa trajetória em números</h2>
+          <p class="secao-subtitulo">Frase curta que complementa a apresentação da empresa.</p>
         </div>
 
-      </div>
+        <div class="row g-4">
 
-    </section><!-- /Team Section -->
-
-
-
-    <!-- Steps (etapas do trabalho e atendimento) -->
-    <section id="steps" class="steps section">
-
-      <!-- Section Title -->
-      <div class="container section-title pb-1" data-aos="fade-up">
-        <span class="subtitle">Atendimento</span>
-        <h2>Um processo simples e transparente</h2>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="features-grid" data-aos="fade-up" data-aos-delay="400">
-          <div class="row g-5">
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-1-circle-fill fs-2"></i>
-                </div>
-
-                <div class="feature-content">
-                  <h3>Primeiro contato</h3>
-                  <p>Você apresenta sua necessidade por WhatsApp ou formulário.</p>
+          <!-- Esquerda: 4 contadores (para adicionar mais, copie um bloco <div class="col-6">) -->
+          <div class="col-lg-7">
+            <div class="row g-4 h-100">
+              <div class="col-6">
+                <div class="numeros-card">
+                  <span class="numeros-valor" data-contador="15" data-sufixo="+">15+</span>
+                  <span class="numeros-rotulo">Anos de experiência</span>
                 </div>
               </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-2-circle-fill fs-2"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Análise Jurídica</h3>
-                  <p>Avaliamos a situação e identificamos as melhores alternativas.</p>
+              <div class="col-6">
+                <div class="numeros-card">
+                  <span class="numeros-valor" data-contador="40" data-sufixo="+">40+</span>
+                  <span class="numeros-rotulo">Profissionais</span>
                 </div>
               </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-3-circle-fill fs-2"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Definição da Estratégia</h3>
-                  <p>Explicamos os próximos passos e orientamos sobre toda a condução do caso.</p>
+              <div class="col-6">
+                <div class="numeros-card">
+                  <span class="numeros-valor" data-contador="98" data-sufixo="%">98%</span>
+                  <span class="numeros-rotulo">Clientes satisfeitos</span>
                 </div>
               </div>
-            </div><!-- End Feature Item -->
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-              <div class="feature-item">
-                <div class="icon-wrapper">
-                  <i class="bi bi-4-circle-fill fs-2"></i>
-                </div>
-                <div class="feature-content">
-                  <h3>Acompanhamento</h3>
-                  <p>Mantemos comunicação constante durante todo o atendimento.</p>
+              <div class="col-6">
+                <div class="numeros-card">
+                  <span class="numeros-valor" data-contador="120" data-sufixo="+">120+</span>
+                  <span class="numeros-rotulo">Projetos realizados</span>
                 </div>
               </div>
-            </div><!-- End Feature Item -->
-
+            </div>
           </div>
 
-          <div class="text-center pt-5 pb-5">
-            <a href="#" class="btn-primary">Fale com um advogado</a>
+          <!-- Direita: gráfico rosca com legenda -->
+          <div class="col-lg-5">
+            <div class="numeros-card-donut numeros-grafico">
+              <h3 class="numeros-grafico-titulo">Distribuição dos atendimentos</h3>
+
+              <div class="donut" role="img" aria-label="Gráfico: 50% categoria A, 30% categoria B e 20% categoria C">
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                  <circle class="donut-fundo" cx="18" cy="18" r="15.9155"></circle>
+                  <circle class="donut-seg donut-seg-1" cx="18" cy="18" r="15.9155" style="--p:50; --o:0;  --i:0">
+                  </circle>
+                  <circle class="donut-seg donut-seg-2" cx="18" cy="18" r="15.9155" style="--p:30; --o:50; --i:1">
+                  </circle>
+                  <circle class="donut-seg donut-seg-3" cx="18" cy="18" r="15.9155" style="--p:20; --o:80; --i:2">
+                  </circle>
+                </svg>
+                <!-- Número no centro da rosca -->
+                <div class="donut-centro">
+                  <span class="numeros-valor" data-contador="2400" data-sufixo="+">2.400+</span>
+                  <span class="numeros-rotulo">atendimentos por ano</span>
+                </div>
+              </div>
+
+              <!-- Legenda (as cores vêm do CSS: ponto-1, ponto-2, ponto-3) -->
+              <ul class="donut-legenda">
+                <li><span class="donut-ponto donut-ponto-1"></span>Categoria A <strong>50%</strong></li>
+                <li><span class="donut-ponto donut-ponto-2"></span>Categoria B <strong>30%</strong></li>
+                <li><span class="donut-ponto donut-ponto-3"></span>Categoria C <strong>20%</strong></li>
+              </ul>
+            </div>
           </div>
 
         </div>
-
       </div>
-
-    </section><!-- /Diferenciais -->
-
+    </section>
 
 
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials section hide">
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Testimonials</span>
-        <h2>What They Say</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde
-          omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p>
-      </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="testimonial-slider swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": {
-                "delay": 4000
-              },
-              "slidesPerView": 1,
-              "spaceBetween": 30,
-              "navigation": {
-                "nextEl": ".swiper-button-next",
-                "prevEl": ".swiper-button-prev"
-              },
-              "breakpoints": {
-                "768": {
-                  "slidesPerView": 2
-                },
-                "1200": {
-                  "slidesPerView": 3
-                }
-              }
-            }
-          </script>
+    <!-- =====================================================================
+         SERVIÇOS | layout "servicos-cards" (grade de cards com ícone)
+         Desktop: 3 colunas | Tablet: 2 colunas | Mobile: 1 coluna
+         O id="servicos" é usado pelo menu; a classe define o layout.
+         ===================================================================== -->
+    <section id="servicos" class="secao servicos-cards">
+      <div class="container">
 
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Serviços</span>
+          <h2 class="secao-titulo">O que fazemos por você</h2>
+          <p class="secao-subtitulo">Frase curta que apresenta os serviços da empresa.</p>
+        </div>
+
+        <!-- Grade de cards (para adicionar um serviço, copie e cole um bloco <div class="col-md-6 col-lg-4">) -->
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <!-- Ícones: https://icons.getbootstrap.com (trocar só o nome "bi-briefcase") -->
+              <div class="servicos-card-icone"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Serviço um</h3>
+              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Serviço dois</h3>
+              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-people" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Serviço três</h3>
+              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Serviço quatro</h3>
+              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-headset" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Serviço cinco</h3>
+              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Serviço seis</h3>
+              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- =====================================================================
+         PORTFÓLIO | layout "portfolio-isotope" (filtros + grade de cards)
+         Desktop: 3 colunas | Tablet: 2 colunas | Mobile: 1 coluna
+         Como funciona o filtro: cada botão tem data-filter=".filter-xxx" e
+         cada card tem a classe "filter-xxx". O botão "Todos" usa data-filter="*".
+         ===================================================================== -->
+    <section id="portfolio" class="secao portfolio-isotope">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Portfólio</span>
+          <h2 class="secao-titulo">Nossos trabalhos</h2>
+          <p class="secao-subtitulo">Frase curta que apresenta os projetos realizados.</p>
+        </div>
+
+        <!-- Botões de filtro (para criar uma categoria nova: copie um botão e mude o data-filter) -->
+        <div class="portfolio-filtros" role="group" aria-label="Filtrar projetos por categoria">
+          <button type="button" class="portfolio-filtro ativo" data-filter="*" aria-pressed="true">Todos</button>
+          <button type="button" class="portfolio-filtro" data-filter=".filter-categoria-1"
+            aria-pressed="false">Categoria 1</button>
+          <button type="button" class="portfolio-filtro" data-filter=".filter-categoria-2"
+            aria-pressed="false">Categoria 2</button>
+          <button type="button" class="portfolio-filtro" data-filter=".filter-categoria-3"
+            aria-pressed="false">Categoria 3</button>
+        </div>
+
+        <!-- Grade de cards (o Isotope organiza os itens .portfolio-item dentro desta .row) -->
+        <div class="row gy-4 portfolio-grade">
+
+          <div class="col-md-6 col-lg-4 portfolio-item filter-categoria-1">
+            <article class="portfolio-card">
+              <!-- Para usar foto, troque o <i> por:
+                   <img src="assets/img/portfolio/projeto-1.jpg" alt="Descrição" width="600" height="450" loading="lazy"> -->
+              <div class="portfolio-card-imagem"><i class="bi bi-image" aria-hidden="true"></i></div>
+              <div class="portfolio-card-corpo">
+                <span class="portfolio-card-categoria">Categoria 1</span>
+                <h3 class="portfolio-card-titulo">Projeto um</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item filter-categoria-2">
+            <article class="portfolio-card">
+              <div class="portfolio-card-imagem"><i class="bi bi-image" aria-hidden="true"></i></div>
+              <div class="portfolio-card-corpo">
+                <span class="portfolio-card-categoria">Categoria 2</span>
+                <h3 class="portfolio-card-titulo">Projeto dois</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item filter-categoria-3">
+            <article class="portfolio-card">
+              <div class="portfolio-card-imagem"><i class="bi bi-image" aria-hidden="true"></i></div>
+              <div class="portfolio-card-corpo">
+                <span class="portfolio-card-categoria">Categoria 3</span>
+                <h3 class="portfolio-card-titulo">Projeto três</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item filter-categoria-1">
+            <article class="portfolio-card">
+              <div class="portfolio-card-imagem"><i class="bi bi-image" aria-hidden="true"></i></div>
+              <div class="portfolio-card-corpo">
+                <span class="portfolio-card-categoria">Categoria 1</span>
+                <h3 class="portfolio-card-titulo">Projeto quatro</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item filter-categoria-2">
+            <article class="portfolio-card">
+              <div class="portfolio-card-imagem"><i class="bi bi-image" aria-hidden="true"></i></div>
+              <div class="portfolio-card-corpo">
+                <span class="portfolio-card-categoria">Categoria 2</span>
+                <h3 class="portfolio-card-titulo">Projeto cinco</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item filter-categoria-3">
+            <article class="portfolio-card">
+              <div class="portfolio-card-imagem"><i class="bi bi-image" aria-hidden="true"></i></div>
+              <div class="portfolio-card-corpo">
+                <span class="portfolio-card-categoria">Categoria 3</span>
+                <h3 class="portfolio-card-titulo">Projeto seis</h3>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <!-- =====================================================================
+         FAQ | layout "faq-accordion" (perguntas frequentes)
+         Só uma resposta fica aberta por vez: isso vem do data-bs-parent="#faqLista",
+         que aponta para o id da lista abaixo. Cada pergunta tem um botão
+         (data-bs-target) ligado a uma resposta (id igual ao do target).
+         ===================================================================== -->
+    <section id="faq" class="secao faq-accordion">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">FAQ</span>
+          <h2 class="secao-titulo">Perguntas frequentes</h2>
+          <p class="secao-subtitulo">Frase curta que convida o visitante a tirar suas dúvidas.</p>
+        </div>
+
+        <!-- Lista de perguntas (para adicionar uma, copie um bloco <div class="faq-item"> e troque os ids faq-1 por faq-7, etc.) -->
+        <div class="faq-lista" id="faqLista">
+
+          <!-- Item 1: aberto por padrão (para começar fechado, tire o "show" da resposta,
+               tire "collapsed" do botão e deixe aria-expanded="false") -->
+          <div class="faq-item">
+            <h3 class="faq-titulo">
+              <button class="faq-pergunta" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1"
+                aria-expanded="true" aria-controls="faq-1">
+                <span>Primeira pergunta frequente?</span>
+                <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-1" class="collapse show" data-bs-parent="#faqLista">
+              <p class="faq-resposta">Resposta clara e direta, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="faq-item">
+            <h3 class="faq-titulo">
+              <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2"
+                aria-expanded="false" aria-controls="faq-2">
+                <span>Segunda pergunta frequente?</span>
+                <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-2" class="collapse" data-bs-parent="#faqLista">
+              <p class="faq-resposta">Resposta clara e direta, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="faq-item">
+            <h3 class="faq-titulo">
+              <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3"
+                aria-expanded="false" aria-controls="faq-3">
+                <span>Terceira pergunta frequente?</span>
+                <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-3" class="collapse" data-bs-parent="#faqLista">
+              <p class="faq-resposta">Resposta clara e direta, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="faq-item">
+            <h3 class="faq-titulo">
+              <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-4"
+                aria-expanded="false" aria-controls="faq-4">
+                <span>Quarta pergunta frequente?</span>
+                <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-4" class="collapse" data-bs-parent="#faqLista">
+              <p class="faq-resposta">Resposta clara e direta, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="faq-item">
+            <h3 class="faq-titulo">
+              <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-5"
+                aria-expanded="false" aria-controls="faq-5">
+                <span>Quinta pergunta frequente?</span>
+                <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-5" class="collapse" data-bs-parent="#faqLista">
+              <p class="faq-resposta">Resposta clara e direta, em duas ou três linhas.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- =====================================================================
+         DEPOIMENTOS | layout "depoimentos-carrossel" (Swiper)
+         Desktop: 3 cards | Tablet: 2 cards | Mobile: 1 card
+         Anda sozinho e tem pontinhos de navegação (configurados no main.js).
+         Para adicionar um depoimento, copie um bloco <div class="swiper-slide">.
+         Mantenha pelo menos 6 depoimentos, para o giro contínuo funcionar bem.
+         ===================================================================== -->
+    <section id="depoimentos" class="secao secao-fundo depoimentos-carrossel">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Depoimentos</span>
+          <h2 class="secao-titulo">O que dizem sobre nós</h2>
+          <p class="secao-subtitulo">Frase curta que apresenta a opinião de quem já foi atendido.</p>
+        </div>
+
+        <!-- Carrossel: a classe "swiper" é do Swiper; "depoimentos-swiper" é nossa -->
+        <div class="swiper depoimentos-swiper">
           <div class="swiper-wrapper">
 
-            <!-- Testimonial Slide 1 -->
+            <!-- Depoimento 1 -->
             <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="200">
-                <div class="testimonial-header">
-                  <img src="assets/img/person/person-f-12.webp" alt="Client" class="img-fluid" loading="lazy">
-                  <div class="rating">
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                  </div>
+              <article class="depoimentos-card">
+                <h3 class="depoimentos-nome"><i class="bi bi-person-circle" aria-hidden="true"></i> Nome do cliente 1
+                </h3>
+                <!-- Estrelas apenas ilustrativas (sem função) -->
+                <div class="depoimentos-estrelas" role="img" aria-label="5 de 5 estrelas">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i>
                 </div>
-                <div class="testimonial-body">
-                  <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
-                    est laborum consectetur adipiscing elit sed eiusmod tempor.</p>
-                </div>
-                <div class="testimonial-footer">
-                  <h5>Jessica Martinez</h5>
-                  <span>UX Designer</span>
-                  <div class="quote-icon">
-                    <i class="bi bi-chat-quote-fill"></i>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End Testimonial Slide -->
+                <p class="depoimentos-texto">Opinião do cliente sobre o atendimento, em duas ou três linhas.</p>
+              </article>
+            </div>
 
-            <!-- Testimonial Slide 2 -->
+            <!-- Depoimento 2 -->
             <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="300">
-                <div class="testimonial-header">
-                  <img src="assets/img/person/person-m-8.webp" alt="Client" class="img-fluid" loading="lazy">
-                  <div class="rating">
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                  </div>
+              <article class="depoimentos-card">
+                <h3 class="depoimentos-nome"><i class="bi bi-person-circle" aria-hidden="true"></i> Nome do cliente 2
+                </h3>
+                <div class="depoimentos-estrelas" role="img" aria-label="5 de 5 estrelas">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i>
                 </div>
-                <div class="testimonial-body">
-                  <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                    pariatur excepteur sint occaecat cupidatat non proident sunt in culpa.</p>
-                </div>
-                <div class="testimonial-footer">
-                  <h5>David Rodriguez</h5>
-                  <span>Software Engineer</span>
-                  <div class="quote-icon">
-                    <i class="bi bi-chat-quote-fill"></i>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End Testimonial Slide -->
+                <p class="depoimentos-texto">Opinião do cliente sobre o atendimento, em duas ou três linhas.</p>
+              </article>
+            </div>
 
-            <!-- Testimonial Slide 3 -->
+            <!-- Depoimento 3 -->
             <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="400">
-                <div class="testimonial-header">
-                  <img src="assets/img/person/person-f-6.webp" alt="Client" class="img-fluid" loading="lazy">
-                  <div class="rating">
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                  </div>
+              <article class="depoimentos-card">
+                <h3 class="depoimentos-nome"><i class="bi bi-person-circle" aria-hidden="true"></i> Nome do cliente 3
+                </h3>
+                <div class="depoimentos-estrelas" role="img" aria-label="5 de 5 estrelas">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i>
                 </div>
-                <div class="testimonial-body">
-                  <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore
-                    et dolore magna aliqua ut enim ad minim veniam quis nostrud.</p>
-                </div>
-                <div class="testimonial-footer">
-                  <h5>Amanda Wilson</h5>
-                  <span>Creative Director</span>
-                  <div class="quote-icon">
-                    <i class="bi bi-chat-quote-fill"></i>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End Testimonial Slide -->
+                <p class="depoimentos-texto">Opinião do cliente sobre o atendimento, em duas ou três linhas.</p>
+              </article>
+            </div>
 
-            <!-- Testimonial Slide 4 -->
+            <!-- Depoimento 4 -->
             <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="500">
-                <div class="testimonial-header">
-                  <img src="assets/img/person/person-m-12.webp" alt="Client" class="img-fluid" loading="lazy">
-                  <div class="rating">
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                  </div>
+              <article class="depoimentos-card">
+                <h3 class="depoimentos-nome"><i class="bi bi-person-circle" aria-hidden="true"></i> Nome do cliente 4
+                </h3>
+                <div class="depoimentos-estrelas" role="img" aria-label="5 de 5 estrelas">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i>
                 </div>
-                <div class="testimonial-body">
-                  <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium
-                    totam rem aperiam eaque ipsa quae ab illo inventore veritatis.</p>
-                </div>
-                <div class="testimonial-footer">
-                  <h5>Ryan Thompson</h5>
-                  <span>Business Analyst</span>
-                  <div class="quote-icon">
-                    <i class="bi bi-chat-quote-fill"></i>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End Testimonial Slide -->
+                <p class="depoimentos-texto">Opinião do cliente sobre o atendimento, em duas ou três linhas.</p>
+              </article>
+            </div>
 
-            <!-- Testimonial Slide 5 -->
+
+            <!-- Depoimento 5 -->
             <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="600">
-                <div class="testimonial-header">
-                  <img src="assets/img/person/person-f-10.webp" alt="Client" class="img-fluid" loading="lazy">
-                  <div class="rating">
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                    <i class="bi bi-star-fill"></i>
-                  </div>
+              <article class="depoimentos-card">
+                <h3 class="depoimentos-nome"><i class="bi bi-person-circle" aria-hidden="true"></i> Nome do cliente 5
+                </h3>
+                <div class="depoimentos-estrelas" role="img" aria-label="5 de 5 estrelas">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i
+                    class="bi bi-star-fill" aria-hidden="true"></i>
                 </div>
-                <div class="testimonial-body">
-                  <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum
-                    deleniti atque corrupti quos dolores et quas molestias excepturi.</p>
-                </div>
-                <div class="testimonial-footer">
-                  <h5>Rachel Chen</h5>
-                  <span>Project Manager</span>
-                  <div class="quote-icon">
-                    <i class="bi bi-chat-quote-fill"></i>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End Testimonial Slide -->
-
-          </div>
-
-          <div class="swiper-navigation">
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Testimonials Section -->
-
-
-
-    <!-- Faq Section -->
-    <section id="faq" class="faq section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">F.A.Q</span>
-        <h2>Dúvidas comuns</h2>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row justify-content-center">
-          <div class="col-lg-7">
-
-            <div class="faq-wrapper">
-
-              <div class="faq-item faq-active-x" data-aos="fade-up" data-aos-delay="150">
-                <div class="faq-header">
-                  <span class="faq-number">01</span>
-                  <h4>Preciso agendar horário para atendimento?</h4>
-                  <div class="faq-toggle">
-                    <i class="bi bi-plus"></i>
-                    <i class="bi bi-dash"></i>
-                  </div>
-                </div>
-                <div class="faq-content">
-                  <div class="content-inner">
-                    <p>Sim. Trabalhamos com atendimento previamente agendado para garantir maior dedicação a cada
-                      cliente.</p>
-                  </div>
-                </div>
-              </div><!-- End FAQ Item -->
-
-              <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
-                <div class="faq-header">
-                  <span class="faq-number">02</span>
-                  <h4>O atendimento pode ser online?</h4>
-                  <div class="faq-toggle">
-                    <i class="bi bi-plus"></i>
-                    <i class="bi bi-dash"></i>
-                  </div>
-                </div>
-                <div class="faq-content">
-                  <div class="content-inner">
-                    <p>Sim. Realizamos atendimentos presenciais e virtuais.</p>
-                  </div>
-                </div>
-              </div><!-- End FAQ Item -->
-
-              <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
-                <div class="faq-header">
-                  <span class="faq-number">03</span>
-                  <h4>Como funciona a primeira consulta?</h4>
-                  <div class="faq-toggle">
-                    <i class="bi bi-plus"></i>
-                    <i class="bi bi-dash"></i>
-                  </div>
-                </div>
-                <div class="faq-content">
-                  <div class="content-inner">
-                    <p>A consulta é destinada à análise inicial da situação e orientação jurídica adequada.</p>
-                  </div>
-                </div>
-              </div><!-- End FAQ Item -->
-
-              <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
-                <div class="faq-header">
-                  <span class="faq-number">04</span>
-                  <h4>Atendem empresas?</h4>
-                  <div class="faq-toggle">
-                    <i class="bi bi-plus"></i>
-                    <i class="bi bi-dash"></i>
-                  </div>
-                </div>
-                <div class="faq-content">
-                  <div class="content-inner">
-                    <p>Sim. Prestamos assessoria jurídica para empresas de diversos segmentos.</p>
-                  </div>
-                </div>
-              </div><!-- End FAQ Item -->
-
+                <p class="depoimentos-texto">Opinião do cliente sobre o atendimento, em duas ou três linhas.</p>
+              </article>
             </div>
 
           </div>
+
+          <!-- Pontinhos de navegação (o Swiper preenche esta div) -->
+          <div class="swiper-pagination depoimentos-pontos"></div>
         </div>
 
       </div>
-
-    </section><!-- /Faq Section -->
-
-
-    <!-- Map Section -->
-    <section id="map" class="section map">
-
-      <!-- Section Title -->
-      <div class="container section-title pb-3" data-aos="fade-up">
-        <h2>Onde estamos</h2>
-        <p><i class="bi bi-geo-alt"></i> Rua Marechal Floriano Peixoto 501. Sala 53 | Bairro: Centro | Porto Alegre -
-          RS.</p>
-      </div><!-- End Section Title -->
-
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.1220151718703!2d-51.22981742379877!3d-30.033357174929236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9519790432904ceb%3A0xf3b193dac6c08c54!2sR.%20Mal.%20Floriano%20Peixoto%2C%20501%20-%2053%20-%20Centro%20Hist%C3%B3rico%2C%20Porto%20Alegre%20-%20RS%2C%2090020-061!5e0!3m2!1spt-BR!2sbr!4v1780942862041!5m2!1spt-BR!2sbr"
-        width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"></iframe>
-
     </section>
 
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section light-background">
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Contato</span>
-        <h2>Fale conosco</h2>
-        <p>Utilize o formulário abaixo para nos enviar uma mensagem, e assim que possível responderemos</p>
-      </div><!-- End Section Title -->
 
+
+    <!-- =====================================================================
+         GALERIA | layout "galeria-carrossel" (Swiper + GLightbox)
+         Desktop: 3 fotos | Tablet: 2 fotos | Mobile: 1 foto
+         Clique na foto: abre ampliada no lightbox (GLightbox).
+         Setas: botões abaixo do carrossel, no canto direito (fora do .swiper).
+         Para adicionar uma foto, copie um bloco <div class="swiper-slide">.
+         Em cada foto: href = imagem grande (lightbox) | src = imagem pequena (miniatura).
+         As imagens abaixo são só de exemplo (picsum.photos): troque pelas suas,
+         ex.: href="assets/img/galeria/foto-1-grande.jpg" src="assets/img/galeria/foto-1.jpg"
+         ===================================================================== -->
+    <section id="galeria" class="secao galeria-carrossel">
       <div class="container">
-        <div class="row gy-4">
-          <div class="col-lg-5">
 
-            <div class="info-item">
-              <div class="info-icon">
-                <i class="bi bi-chat-dots"></i>
-              </div>
-              <div class="info-content hide">
-                <h4>Let's Connect</h4>
-                <p>We're here to discuss your vision and explore how we can bring it to life together.</p>
-              </div>
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Galeria</span>
+          <h2 class="secao-titulo">Conheça nosso espaço</h2>
+          <p class="secao-subtitulo">Frase curta que apresenta as imagens da galeria.</p>
+        </div>
+
+        <!-- Carrossel -->
+        <div class="swiper galeria-swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <a href="https://picsum.photos/id/10/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+                aria-label="Ampliar foto 1">
+                <img src="https://picsum.photos/id/10/600/450" alt="Descrição da foto 1" width="600" height="450"
+                  loading="lazy">
+              </a>
             </div>
 
-            <div class="contact-details">
+            <div class="swiper-slide">
+              <a href="https://picsum.photos/id/11/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+                aria-label="Ampliar foto 2">
+                <img src="https://picsum.photos/id/11/600/450" alt="Descrição da foto 2" width="600" height="450"
+                  loading="lazy">
+              </a>
+            </div>
 
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-envelope-open"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Nosso Email</span>
-                  <span class="detail-value">contact@example.com</span>
-                </div>
-              </div>
+            <div class="swiper-slide">
+              <a href="https://picsum.photos/id/13/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+                aria-label="Ampliar foto 3">
+                <img src="https://picsum.photos/id/13/600/450" alt="Descrição da foto 3" width="600" height="450"
+                  loading="lazy">
+              </a>
+            </div>
 
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-telephone-outbound"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Ligue para nós</span>
-                  <span class="detail-value">+1 (555) 432-8976</span>
-                </div>
-              </div>
+            <div class="swiper-slide">
+              <a href="https://picsum.photos/id/14/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+                aria-label="Ampliar foto 4">
+                <img src="https://picsum.photos/id/14/600/450" alt="Descrição da foto 4" width="600" height="450"
+                  loading="lazy">
+              </a>
+            </div>
 
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-geo-alt-fill"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Visite-nos</span>
-                  <span class="detail-value">547 Rua Madison Avenue<br>Porto Alegre, RS</span>
-                </div>
-              </div>
+            <div class="swiper-slide">
+              <a href="https://picsum.photos/id/15/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+                aria-label="Ampliar foto 5">
+                <img src="https://picsum.photos/id/15/600/450" alt="Descrição da foto 5" width="600" height="450"
+                  loading="lazy">
+              </a>
+            </div>
 
+            <div class="swiper-slide">
+              <a href="assets/img/img-01.jpg" class="glightbox galeria-item" data-gallery="galeria"
+                aria-label="Ampliar foto 6">
+                <img src="assets/img/img-01.jpg" alt="Descrição da foto 6" width="600" height="450" loading="lazy">
+              </a>
             </div>
 
           </div>
+        </div>
 
-          <div class="col-lg-7">
-            <div class="form-wrapper">
-              <div class="form-header">
-                <h3>Envie uma mensagem</h3>
-              </div>
+        <!-- Setas: ficam FORA do carrossel, abaixo dele, alinhadas à direita -->
+        <div class="galeria-setas">
+          <button class="galeria-seta galeria-anterior" type="button" aria-label="Foto anterior">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i>
+          </button>
+          <button class="galeria-seta galeria-proxima" type="button" aria-label="Próxima foto">
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
 
-              <form action="forms/contact.php" method="post" class="php-email-form">
+      </div>
+    </section>
 
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label>Nome completo</label>
-                      <input type="text" name="name" required="">
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label>Email Address</label>
-                      <input type="email" name="email" required="">
-                    </div>
-                  </div>
-                </div>
 
-                <div class="form-group">
-                  <label>Assunto</label>
-                  <input type="text" name="subject" required="">
-                </div>
 
-                <div class="form-group">
-                  <label for="projectMessage">Mensagem</label>
-                  <textarea name="message" id="projectMessage" rows="5" required=""></textarea>
-                </div>
 
-                <div class="my-3">
-                  <div class="loading">Carregando</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Sua mensagem foi enviada com sucesso! Obrigado</div>
-                </div>
 
-                <button type="submit" class="submit-btn">
-                  <span>Enviar mensagem</span>
-                  <i class="bi bi-arrow-right"></i>
-                </button>
 
-              </form>
 
+    <!-- =====================================================================
+         CLIENTES | layout "logos-carrossel" (Swiper, movimento contínuo)
+         Desktop: 5 logos | menores telas: 4, 3 e 2 logos (configurado no main.js)
+         Anda sozinho, sem pausas e sem setas. Cada pontinho = uma "linha" inteira.
+         Logos em PNG de 320 x 200 px, na pasta assets/img/.
+         Para adicionar um cliente, copie um bloco <div class="swiper-slide">.
+         ===================================================================== -->
+    <section id="clientes" class="secao secao-fundo logos-carrossel">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Clientes</span>
+          <!-- <h2 class="secao-titulo">Quem confia em nós</h2>
+          <p class="secao-subtitulo">Frase curta que apresenta clientes e parceiros.</p> -->
+        </div>
+
+        <!-- Carrossel -->
+        <div class="swiper logos-swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-amil.png" alt="Logotipo Amil" width="320"
+                  height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-asaprev.png" alt="Logotipo Asaprev"
+                  width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-bradesco.png" alt="Logotipo Bradesco"
+                  width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-cassi.png" alt="Logotipo Cassi"
+                  width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-geap-saude.png" alt="Logotipo Geap Saúde"
+                  width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-mediservice.png"
+                  alt="Logotipo Mediservice" width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-notredame.png" alt="Logotipo Notre Dame"
+                  width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-parana-clinicas.png"
+                  alt="Logotipo Paraná Clínicas" width="320" height="200" loading="lazy"></div>
+            </div>
+            <div class="swiper-slide">
+              <div class="logos-item"><img src="assets/img/clientes/conv-logo-pladisa.png" alt="Logotipo Pladisa"
+                  width="320" height="200" loading="lazy"></div>
             </div>
 
           </div>
 
         </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- =====================================================================
+         CARDÁPIO | layout "cardapio-lista" (busca em tempo real + categorias)
+         A busca olha só o NOME do produto (.cardapio-nome); a categoria aparece
+         no resultado quando algum item dela é encontrado.
+         Para adicionar um produto: copie um <li class="cardapio-item">.
+         Para adicionar uma categoria: copie um bloco <div class="cardapio-categoria">.
+         ===================================================================== -->
+    <section id="cardapio" class="secao cardapio-lista">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Cardápio</span>
+          <h2 class="secao-titulo">Conheça nossas opções</h2>
+          <p class="secao-subtitulo">Digite abaixo para encontrar o que você procura.</p>
+        </div>
+
+        <div class="cardapio-conteudo">
+
+          <!-- Campo de busca -->
+          <div class="cardapio-busca">
+            <label for="cardapioBusca" class="visually-hidden">Buscar no cardápio</label>
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="search" id="cardapioBusca" class="form-control cardapio-campo"
+                   placeholder="Digite aqui sua busca" autocomplete="off">
+          </div>
+
+          <!-- Contador de resultados (o texto é preenchido pelo main.js) -->
+          <p class="cardapio-contagem hide" role="status" aria-live="polite"></p>
+
+          <!-- Categoria 1 -->
+          <div class="cardapio-categoria">
+            <h3 class="cardapio-categoria-titulo">Cafés</h3>
+            <ul class="cardapio-itens">
+              <li class="cardapio-item"><a href="assets/img/cardapio/cafe1.jpg" class="cardapio-foto" data-title="Espresso" data-description="Grão selecionado, intenso e encorpado."><img src="assets/img/cardapio/cafe1.jpg" alt="Foto: Espresso" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Espresso</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 6,00</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/cafe2.jpg" class="cardapio-foto" data-title="Cappuccino"><img src="assets/img/cardapio/cafe2.jpg" alt="Foto: Cappuccino" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Cappuccino</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 12,00</span><small class="cardapio-obs">Cappuccino, leite vaporizado e canela.</small></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/cafe3.jpg" class="cardapio-foto" data-title="Espresso" data-description="Grão selecionado, intenso e encorpado."><img src="assets/img/cardapio/cafe3.jpg" alt="Foto: Coado" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Coado</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 4,00</span></li>
+            </ul>
+          </div>
+
+          <!-- Categoria 2 -->
+          <div class="cardapio-categoria">
+            <h3 class="cardapio-categoria-titulo">Doces</h3>
+            <ul class="cardapio-itens">
+              <li class="cardapio-item"><a href="assets/img/cardapio/bolo-cenoura.jpg" class="cardapio-foto" data-title="Bolo" data-description="Bolo Ceneoura"><img src="assets/img/cardapio/bolo-cenoura.jpg" alt="Foto: Bolo" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Bolo de Cenoura</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 16,00</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/browie1.jpg" class="cardapio-foto" data-title="Browie" data-description="Browie"><img src="assets/img/cardapio/browie1.jpg" alt="Foto: Browie" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Browie</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 8,50</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/torta1.jpg" class="cardapio-foto" data-title="Torta"><img src="assets/img/cardapio/torta1.jpg" alt="Foto: Torta" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Torta de Frango</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 12,00</span><small class="cardapio-obs">Frango desfiado com recheio de catupiri.</small></li>
+            </ul>
+          </div>
+
+          <!-- Mensagem quando a busca não encontra nada (escondida por padrão) -->
+          <p class="cardapio-vazio" role="status" hidden>
+            Nenhum item encontrado para “<span class="cardapio-termo"></span>”.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <!-- =====================================================================
+         CONTATO | layout "contato-whatsapp" (formulário que abre o WhatsApp)
+         Não envia dados para servidor: o main.js monta a mensagem e abre
+         o WhatsApp com o texto pronto.
+         TROCAR O NÚMERO em data-whatsapp: código do país + DDD + número,
+         só dígitos (ex.: 5551999999999). Mantenha igual ao do botão flutuante.
+         ===================================================================== -->
+    <section id="contato" class="secao contato-whatsapp">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Contato</span>
+          <h2 class="secao-titulo">Fale conosco</h2>
+          <p class="secao-subtitulo">Preencha os campos e continue a conversa pelo WhatsApp.</p>
+        </div>
+
+        <!-- novalidate: a validação é feita pelo main.js (mensagens do Bootstrap) -->
+        <form id="contatoForm" class="contato-form needs-validation" data-whatsapp="5551999999999" novalidate>
+
+          <div class="mb-3">
+            <label for="contatoNome" class="form-label">Nome</label>
+            <input type="text" class="form-control" id="contatoNome" name="nome" autocomplete="name" required>
+            <div class="invalid-feedback">Informe seu nome.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="contatoTelefone" class="form-label">Telefone</label>
+            <input type="tel" class="form-control" id="contatoTelefone" name="telefone" autocomplete="tel"
+              inputmode="tel" placeholder="(00) 00000-0000" maxlength="15" pattern="\(\d{2}\) \d{4,5}-\d{4}" required>
+            <div class="invalid-feedback">Informe um telefone válido, com DDD.</div>
+          </div>
+
+          <div class="mb-4">
+            <label for="contatoMensagem" class="form-label">Mensagem</label>
+            <textarea class="form-control" id="contatoMensagem" name="mensagem" rows="4" required></textarea>
+            <div class="invalid-feedback">Escreva sua mensagem.</div>
+          </div>
+
+          <button type="submit" class="btn btn-cta">
+            <i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i> Enviar pelo WhatsApp
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+
+
+
+
+
+    <!-- =====================================================================
+         MAPA | layout "mapa-embed" (introdução discreta + Google Maps em largura total)
+         O mapa fica FORA do .container de propósito, para ocupar 100% da largura.
+         Para trocar o local: mude o texto depois de "q=" no src (use + no lugar
+         de espaços). Ex.: q=Rua+Exemplo,+123,+Taquari,+RS
+         ===================================================================== -->
+    <section id="mapa" class="mapa-embed" aria-label="Mapa de localização">
+
+      <!-- Cabeçalho da seção (padrão reutilizável) -->
+      <div class="secao secao-cabecalho pb-0">
+        <span class="secao-rotulo">localização</span>
+        <h2 class="secao-titulo">Venha nos visitar!</h2>
       </div>
 
-    </section><!-- /Contact Section -->
+      <!-- Mapa (largura total) -->
+      <iframe src="https://maps.google.com/maps?q=Taquari,+RS,+Brasil&hl=pt-BR&z=14&output=embed"
+        title="Mapa com a localização da empresa em Taquari, RS" width="100%" height="450" style="border:0;"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+
+
+
 
   </main>
 
-  <footer id="footer" class="footer dark-background">
 
-    <div class="container footer-top">
+
+
+  <!-- =====================================================================
+       RODAPÉ | layout "rodape" (fundo azul do tema, letras brancas)
+       Colunas: marca | links rápidos | contato | redes sociais
+       Desktop: 4 colunas | Tablet: 2 colunas | Mobile: 1 coluna
+       ===================================================================== -->
+
+  <footer id="rodape" class="rodape">
+    <div class="container">
       <div class="row gy-4">
-        <div class="col-lg-4 col-md-12 footer-about">
-          <a href="index.html" class="logo d-flex align-items-center">
-            <span class="sitename">Lawyer ©</span>
+
+        <!-- Coluna 1: marca + frase curta -->
+        <div class="col-md-6 col-lg-4">
+          <a href="index.html" class="logo" aria-label="Nome da Empresa - página inicial">
+            <i class="bi bi-layers-fill" aria-hidden="true"></i>
+            <span>BASE</span>
           </a>
-          <p>Site para escritório experimental.</p>
-          <div class="social-links d-flex mt-4">
-            <a href=""><i class="bi bi-twitter-x"></i></a>
-            <a href=""><i class="bi bi-facebook"></i></a>
-            <a href=""><i class="bi bi-instagram"></i></a>
-            <a href=""><i class="bi bi-linkedin"></i></a>
-          </div>
+          <p class="rodape-texto">Frase curta que resume a empresa e o que ela oferece.</p>
         </div>
 
-        <div class="col-lg-4 col-6 footer-links">
-          <h4>Links importantes</h4>
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Sobre nós</a></li>
-            <li><a href="#">Serviços</a></li>
-            <li><a href="#">Termos de servicos</a></li>
-            <li><a href="#">Política de privacidade</a></li>
+        <!-- Coluna 2: links rápidos (mesmas seções do menu) -->
+        <div class="col-12 col-md-3 col-lg-2">
+          <h3 class="rodape-titulo">Links</h3>
+          <ul class="rodape-lista">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
           </ul>
         </div>
 
-        <div class="col-lg-4 col-md-12 footer-contact text-center text-md-start hide">
-          <h4>Contact Us</h4>
-          <p>A108 Adam Street</p>
-          <p>New York, NY 535022</p>
-          <p>United States</p>
-          <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
-          <p><strong>Email:</strong> <span>info@example.com</span></p>
+        <!-- Coluna 3: contato -->
+        <div class="col-12 col-md-3 col-lg-3">
+          <h3 class="rodape-titulo">Contato</h3>
+          <ul class="rodape-lista rodape-contato">
+            <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Taquari, RS</span></li>
+            <li><i class="bi bi-telephone-fill" aria-hidden="true"></i><a href="tel:+5551999999999">(51) 99999-9999</a>
+            </li>
+            <li><i class="bi bi-envelope-fill" aria-hidden="true"></i><a
+                href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 4: redes sociais (troque os links; apague os ícones que não usar) -->
+        <div class="col-md-6 col-lg-3">
+          <h3 class="rodape-titulo">Redes sociais</h3>
+          <div class="rodape-redes">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i
+                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i
+                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://wa.me/5551999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+                class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+          </div>
         </div>
 
       </div>
     </div>
 
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">Lawyer</strong> <span>Todos direitos reservados</span>
-      </p>
-      <div class="credits">
-        Designed by <a href="https://tioliveira.com.br/">Tiago Oliveira</a>
+    <!-- Faixa de copyright -->
+    <div class="rodape-copy">
+      <div class="container">
+        &copy; 2026 Nome da Empresa. Todos os direitos reservados.
       </div>
     </div>
-
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
-  <!-- Main JS File -->
+
+  <!-- =====================================================================
+       BOTÃO "VOLTAR AO TOPO"
+       ===================================================================== -->
+  <button id="voltarTopo" class="voltar-topo" type="button" aria-label="Voltar ao topo">
+    <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
+  </button>
+
+  <!-- =====================================================================
+      BOTÃO FLUTUANTE DO WHATSAPP
+      Número: código do país + DDD + número, só dígitos (ex.: 5551999999999)
+      O texto depois de ?text= é a mensagem inicial (já codificada para URL).
+      Para remover o botão em um projeto, apague este bloco e o CSS "11".
+      ===================================================================== -->
+  <a class="whatsapp-flutuante"
+    href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+    target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+
+  <!-- ===== JS de terceiros via CDN (Bootstrap bundle já inclui o Popper) ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ===== Bibliotecas OPCIONAIS: descomente só o que o projeto usar ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+  <!-- Isotope precisa do imagesLoaded para calcular o layout depois que as imagens carregam -->
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"></script>
+
+  <!-- ===== JS principal do template ===== -->
   <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>
