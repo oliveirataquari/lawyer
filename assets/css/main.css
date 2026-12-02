@@ -55,7 +55,8 @@
    ========================================================================= */
 html {
   /* Quando clicar num link de âncora, a seção para abaixo do header fixo */
-  scroll-padding-top: var(--header-h);
+  /* scroll-padding-top: var(--header-h); */
+  scroll-padding-top: calc(var(--header-h) + 20px);
 }
 
 body {
