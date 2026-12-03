@@ -83,8 +83,9 @@
 
 <!-- data-bs-spy: destaca no menu a seção que está visível (Scrollspy do Bootstrap) -->
 
-<body data-bs-spy="scroll" data-bs-target="#navmenu" data-bs-root-margin="-80px 0px -60% 0px"
-  data-bs-smooth-scroll="true" tabindex="0">
+<!-- <body data-bs-spy="scroll" data-bs-target="#navmenu" data-bs-root-margin="-80px 0px -60% 0px" data-bs-smooth-scroll="true" tabindex="0"> -->
+
+<body data-bs-spy="scroll" data-bs-target="#navmenu" data-bs-root-margin="-80px 0px -60% 0px" tabindex="0">
 
   <!-- =====================================================================
        PRELOADER (ícone de carregamento)
@@ -207,6 +208,7 @@
     </section>
 
 
+
     <!-- =====================================================================
          HERO 2 (segunda seção da página)
     ===================================================================== -->
@@ -263,10 +265,11 @@
           <!-- Coluna de texto -->
           <div class="col-lg-6">
             <span class="secao-rotulo">Sobre nós</span>
-            <h2 class="secao-titulo">Uma frase curta que resume quem somos.</h2>
+            <h2 class="secao-titulo">Assessoria jurídica com estratégia e compromisso.</h2>
             <p class="sobre-texto">
-              Parágrafo de apresentação da empresa: há quanto tempo atua, o que faz e o que a diferencia.
-              Duas ou três linhas bastam.
+              Atuamos na defesa dos direitos de pessoas e empresas, oferecendo orientação jurídica clara, atendimento
+              personalizado e acompanhamento próximo em cada etapa. Nosso compromisso é proporcionar segurança jurídica
+              e soluções adequadas para cada situação.
             </p>
 
             <!-- Lista de destaques (copie e cole um <li> para adicionar mais itens) -->
@@ -281,7 +284,39 @@
           </div>
 
         </div>
+
+        <div class="row g-4 pt-5" data-aos="fade-up" data-aos-delay="100" >
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Experiência e conhecimento jurídico</h3>
+              <p class="servicos-card-texto">Atuação pautada pelo estudo constante da legislação e pelo conhecimento das
+                particularidades de cada demanda.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Transparência e confiança</h3>
+              <p class="servicos-card-texto">Clareza nas orientações, nos honorários e no acompanhamento de cada etapa
+                do trabalho.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-people" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Atendimento próximo e personalizado</h3>
+              <p class="servicos-card-texto">Cada cliente recebe atenção individualizada, com soluções jurídicas
+                adequadas à sua realidade e necessidade.</p>
+            </div>
+          </div>
+
+        </div>
+
       </div>
+
     </section>
 
 
@@ -376,8 +411,6 @@
 
 
 
-
-
     <!-- =====================================================================
          SERVIÇOS | layout "servicos-cards" (grade de cards com ícone)
          Desktop: 3 colunas | Tablet: 2 colunas | Mobile: 1 coluna
@@ -399,49 +432,49 @@
           <div class="col-md-6 col-lg-4">
             <div class="servicos-card">
               <!-- Ícones: https://icons.getbootstrap.com (trocar só o nome "bi-briefcase") -->
-              <div class="servicos-card-icone"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
-              <h3 class="servicos-card-titulo">Serviço um</h3>
-              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="servicos-card">
-              <div class="servicos-card-icone"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
-              <h3 class="servicos-card-titulo">Serviço dois</h3>
-              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="servicos-card">
               <div class="servicos-card-icone"><i class="bi bi-people" aria-hidden="true"></i></div>
-              <h3 class="servicos-card-titulo">Serviço três</h3>
-              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+              <h3 class="servicos-card-titulo">Direito Civil</h3>
+              <p class="servicos-card-texto">Contratos, indenizações, responsabilidade civil e conflitos patrimoniais.</p>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-4">
             <div class="servicos-card">
-              <div class="servicos-card-icone"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
-              <h3 class="servicos-card-titulo">Serviço quatro</h3>
-              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+              <div class="servicos-card-icone"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Direito Trabalhista</h3>
+              <p class="servicos-card-texto">Defesa de empregados e empregadores em demandas trabalhistas.</p>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-4">
             <div class="servicos-card">
-              <div class="servicos-card-icone"><i class="bi bi-headset" aria-hidden="true"></i></div>
-              <h3 class="servicos-card-titulo">Serviço cinco</h3>
-              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+              <div class="servicos-card-icone"><i class="bi bi-umbrella" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Direito Previdenciário</h3>
+              <p class="servicos-card-texto">Aposentadorias, benefícios e revisões junto ao INSS.</p>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-4">
             <div class="servicos-card">
-              <div class="servicos-card-icone"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
-              <h3 class="servicos-card-titulo">Serviço seis</h3>
-              <p class="servicos-card-texto">Descrição curta do serviço, em duas ou três linhas.</p>
+              <div class="servicos-card-icone"><i class="bi bi-building" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Direito Empresarial</h3>
+              <p class="servicos-card-texto">Assessoria jurídica preventiva e consultiva para empresas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-house-heart" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Direito de Família</h3>
+              <p class="servicos-card-texto">Divórcio, guarda, pensão alimentícia e inventários.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-cart-check" aria-hidden="true"></i></div>
+              <h3 class="servicos-card-titulo">Direito do Consumidor</h3>
+              <p class="servicos-card-texto">Defesa dos direitos do consumidor em situações de abuso ou prejuízo.</p>
             </div>
           </div>
 
@@ -458,7 +491,7 @@
          Como funciona o filtro: cada botão tem data-filter=".filter-xxx" e
          cada card tem a classe "filter-xxx". O botão "Todos" usa data-filter="*".
          ===================================================================== -->
-    <section id="portfolio" class="secao portfolio-isotope">
+    <section id="portfolio" class="hide secao portfolio-isotope">
       <div class="container">
 
         <!-- Cabeçalho da seção (padrão reutilizável) -->
@@ -548,6 +581,64 @@
       </div>
     </section>
 
+
+
+
+
+        <!-- =====================================================================
+         SERVIÇOS | layout "servicos-cards" (grade de cards com ícone)
+         Desktop: 3 colunas | Tablet: 2 colunas | Mobile: 1 coluna
+         O id="servicos" é usado pelo menu; a classe define o layout.
+         ===================================================================== -->
+    <section id="atendimento" class="secao servicos-cards">
+      <div class="container">
+
+        <!-- Cabeçalho da seção (padrão reutilizável) -->
+        <div class="secao-cabecalho">
+          <span class="secao-rotulo">Atendimento</span>
+          <h2 class="secao-titulo">Um processo simples e transparente</h2>
+          <!-- <p class="secao-subtitulo">As etapas.</p> -->
+        </div>
+
+        <!-- Grade de cards (para adicionar um serviço, copie e cole um bloco <div class="col-md-6 col-lg-4">) -->
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-3">
+            <div class="servicos-card">
+              <div class="servicos-card-icone2"><i class="bi bi-1-square-fill"></i></div>
+              <h3 class="servicos-card-titulo">Direito Civil</h3>
+              <p class="servicos-card-texto">Contratos, indenizações, responsabilidade civil e conflitos patrimoniais.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-2-square-fill"></i></div>
+              <h3 class="servicos-card-titulo">Direito Trabalhista</h3>
+              <p class="servicos-card-texto">Defesa de empregados e empregadores em demandas trabalhistas.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-3-square-fill"></i></div>
+              <h3 class="servicos-card-titulo">Direito Previdenciário</h3>
+              <p class="servicos-card-texto">Aposentadorias, benefícios e revisões junto ao INSS.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="servicos-card">
+              <div class="servicos-card-icone"><i class="bi bi-4-square-fill"></i></div>
+              <h3 class="servicos-card-titulo">Direito Empresarial</h3>
+              <p class="servicos-card-texto">Assessoria jurídica preventiva e consultiva para empresas.</p>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
 
 
 
@@ -845,9 +936,6 @@
 
 
 
-
-
-
     <!-- =====================================================================
          CLIENTES | layout "logos-carrossel" (Swiper, movimento contínuo)
          Desktop: 5 logos | menores telas: 4, 3 e 2 logos (configurado no main.js)
@@ -940,7 +1028,7 @@
             <label for="cardapioBusca" class="visually-hidden">Buscar no cardápio</label>
             <i class="bi bi-search" aria-hidden="true"></i>
             <input type="search" id="cardapioBusca" class="form-control cardapio-campo"
-                   placeholder="Digite aqui sua busca" autocomplete="off">
+              placeholder="Digite aqui sua busca" autocomplete="off">
           </div>
 
           <!-- Contador de resultados (o texto é preenchido pelo main.js) -->
@@ -950,9 +1038,21 @@
           <div class="cardapio-categoria">
             <h3 class="cardapio-categoria-titulo">Cafés</h3>
             <ul class="cardapio-itens">
-              <li class="cardapio-item"><a href="assets/img/cardapio/cafe1.jpg" class="cardapio-foto" data-title="Espresso" data-description="Grão selecionado, intenso e encorpado."><img src="assets/img/cardapio/cafe1.jpg" alt="Foto: Espresso" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Espresso</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 6,00</span></li>
-              <li class="cardapio-item"><a href="assets/img/cardapio/cafe2.jpg" class="cardapio-foto" data-title="Cappuccino"><img src="assets/img/cardapio/cafe2.jpg" alt="Foto: Cappuccino" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Cappuccino</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 12,00</span><small class="cardapio-obs">Cappuccino, leite vaporizado e canela.</small></li>
-              <li class="cardapio-item"><a href="assets/img/cardapio/cafe3.jpg" class="cardapio-foto" data-title="Espresso" data-description="Grão selecionado, intenso e encorpado."><img src="assets/img/cardapio/cafe3.jpg" alt="Foto: Coado" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Coado</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 4,00</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/cafe1.jpg" class="cardapio-foto"
+                  data-title="Espresso" data-description="Grão selecionado, intenso e encorpado."><img
+                    src="assets/img/cardapio/cafe1.jpg" alt="Foto: Espresso" width="40" height="40"
+                    loading="lazy"></a><span class="cardapio-nome">Espresso</span><span
+                  class="cardapio-linha"></span><span class="cardapio-preco">R$ 6,00</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/cafe2.jpg" class="cardapio-foto"
+                  data-title="Cappuccino"><img src="assets/img/cardapio/cafe2.jpg" alt="Foto: Cappuccino" width="40"
+                    height="40" loading="lazy"></a><span class="cardapio-nome">Cappuccino</span><span
+                  class="cardapio-linha"></span><span class="cardapio-preco">R$ 12,00</span><small
+                  class="cardapio-obs">Cappuccino, leite vaporizado e canela.</small></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/cafe3.jpg" class="cardapio-foto"
+                  data-title="Espresso" data-description="Grão selecionado, intenso e encorpado."><img
+                    src="assets/img/cardapio/cafe3.jpg" alt="Foto: Coado" width="40" height="40"
+                    loading="lazy"></a><span class="cardapio-nome">Coado</span><span class="cardapio-linha"></span><span
+                  class="cardapio-preco">R$ 4,00</span></li>
             </ul>
           </div>
 
@@ -960,9 +1060,20 @@
           <div class="cardapio-categoria">
             <h3 class="cardapio-categoria-titulo">Doces</h3>
             <ul class="cardapio-itens">
-              <li class="cardapio-item"><a href="assets/img/cardapio/bolo-cenoura.jpg" class="cardapio-foto" data-title="Bolo" data-description="Bolo Ceneoura"><img src="assets/img/cardapio/bolo-cenoura.jpg" alt="Foto: Bolo" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Bolo de Cenoura</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 16,00</span></li>
-              <li class="cardapio-item"><a href="assets/img/cardapio/browie1.jpg" class="cardapio-foto" data-title="Browie" data-description="Browie"><img src="assets/img/cardapio/browie1.jpg" alt="Foto: Browie" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Browie</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 8,50</span></li>
-              <li class="cardapio-item"><a href="assets/img/cardapio/torta1.jpg" class="cardapio-foto" data-title="Torta"><img src="assets/img/cardapio/torta1.jpg" alt="Foto: Torta" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Torta de Frango</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 12,00</span><small class="cardapio-obs">Frango desfiado com recheio de catupiri.</small></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/bolo-cenoura.jpg" class="cardapio-foto"
+                  data-title="Bolo" data-description="Bolo Ceneoura"><img src="assets/img/cardapio/bolo-cenoura.jpg"
+                    alt="Foto: Bolo" width="40" height="40" loading="lazy"></a><span class="cardapio-nome">Bolo de
+                  Cenoura</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$ 16,00</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/browie1.jpg" class="cardapio-foto"
+                  data-title="Browie" data-description="Browie"><img src="assets/img/cardapio/browie1.jpg"
+                    alt="Foto: Browie" width="40" height="40" loading="lazy"></a><span
+                  class="cardapio-nome">Browie</span><span class="cardapio-linha"></span><span class="cardapio-preco">R$
+                  8,50</span></li>
+              <li class="cardapio-item"><a href="assets/img/cardapio/torta1.jpg" class="cardapio-foto"
+                  data-title="Torta"><img src="assets/img/cardapio/torta1.jpg" alt="Foto: Torta" width="40" height="40"
+                    loading="lazy"></a><span class="cardapio-nome">Torta de Frango</span><span
+                  class="cardapio-linha"></span><span class="cardapio-preco">R$ 12,00</span><small
+                  class="cardapio-obs">Frango desfiado com recheio de catupiri.</small></li>
             </ul>
           </div>
 
@@ -974,7 +1085,6 @@
         </div>
       </div>
     </section>
-
 
 
 
@@ -1026,7 +1136,6 @@
         </form>
       </div>
     </section>
-
 
 
 

@@ -56,7 +56,7 @@
 html {
   /* Quando clicar num link de âncora, a seção para abaixo do header fixo */
   /* scroll-padding-top: var(--header-h); */
-  scroll-padding-top: 150px !important;
+  scroll-padding-top: calc(var(--header-h) - 10px);
 }
 
 body {
@@ -187,6 +187,14 @@ h6 {
   max-height: 36px;
   width: auto;
 }
+
+.header .copyright {
+  font-size: 0.5em;      /* menor que o texto principal */
+  vertical-align: super; /* sobe o símbolo */
+  opacity: .5;
+  margin-left: 4px;
+}
+
 
 /* ----- Ações à direita (botão + hambúrguer) ----- */
 .header-actions {
@@ -620,7 +628,7 @@ h6 {
   }
 
   .header-sobre-hero:not(.scrolled) .navmenu .nav-link::after {
-    background: #fff;
+    background: var(--color-primary);
   }
 }
 
@@ -909,12 +917,31 @@ h6 {
   font-size: 1.6rem;
   transition: background-color .25s, color .25s;
 }
-
 /* Ao passar o mouse no card: círculo azul e ícone branco */
 .servicos-card:hover .servicos-card-icone {
   background: var(--color-primary);
   color: #fff;
 }
+
+/* Ícone número das etapas de atendimento */
+.servicos-card-icone2 {
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 1.6rem;
+  transition: background-color .25s, color .25s;
+}
+.servicos-card:hover .servicos-card-icone2 {
+  background: var(--color-primary);
+  color: #fff;
+}
+
 
 /* Título e texto do card */
 .servicos-card-titulo {
