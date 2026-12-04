@@ -249,16 +249,17 @@
     <!-- =====================================================================
          SOBRE NÓS
     ===================================================================== -->
-    <section id="sobre" class="secao secao-fundo">
+    <section id="sobre" class="secao sobre" style="background: url(./assets/img/bg-quem-somos1.jpg) no-repeat; background-size: cover;">
       <div class="container">
-        <div class="row align-items-center gy-5">
+        <div class="row align-items-center gy-5 gx-5">
 
           <!-- Coluna da imagem -->
           <div class="col-lg-6">
             <div class="sobre-visual">
               <!-- Para usar foto, troque o <i> por:
                    <img src="assets/img/sobre.jpg" alt="Descrição da imagem" width="800" height="600" loading="lazy"> -->
-              <i class="bi bi-image" aria-hidden="true"></i>
+              <!-- <i class="bi bi-image" aria-hidden="true"></i> -->
+               <img src="assets/img/sobre1.jpg" alt="Descrição da imagem" width="800" height="600" loading="lazy">
             </div>
           </div>
 
@@ -273,7 +274,7 @@
             </p>
 
             <!-- Lista de destaques (copie e cole um <li> para adicionar mais itens) -->
-            <ul class="sobre-lista">
+            <ul class="sobre-lista hide">
               <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Primeiro diferencial da empresa</span>
               </li>
               <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Segundo diferencial da empresa</span>
@@ -286,6 +287,7 @@
         </div>
 
         <div class="row g-4 pt-5" data-aos="fade-up" data-aos-delay="100" >
+          
           <div class="col-md-6 col-lg-4">
             <div class="servicos-card">
               <div class="servicos-card-icone"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
@@ -331,7 +333,7 @@
          GRÁFICO: cada <circle> tem --p (percentual) e --o (onde começa = soma dos anteriores).
                   Os percentuais devem somar 100.
          ===================================================================== -->
-    <section id="numeros" class="secao numeros-painel">
+    <section id="numeros" class="hide secao numeros-painel">
       <div class="container">
 
         <!-- Cabeçalho da seção (padrão reutilizável) -->
@@ -590,7 +592,7 @@
          Desktop: 3 colunas | Tablet: 2 colunas | Mobile: 1 coluna
          O id="servicos" é usado pelo menu; a classe define o layout.
          ===================================================================== -->
-    <section id="atendimento" class="secao servicos-cards">
+    <section id="atendimento" class="secao servicos-cards" >
       <div class="container">
 
         <!-- Cabeçalho da seção (padrão reutilizável) -->
@@ -1011,7 +1013,7 @@
          Para adicionar um produto: copie um <li class="cardapio-item">.
          Para adicionar uma categoria: copie um bloco <div class="cardapio-categoria">.
          ===================================================================== -->
-    <section id="cardapio" class="secao cardapio-lista">
+    <section id="cardapio" class="hide secao cardapio-lista">
       <div class="container">
 
         <!-- Cabeçalho da seção (padrão reutilizável) -->
